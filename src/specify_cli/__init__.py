@@ -5252,6 +5252,8 @@ def workflow_catalog_remove(
     """Remove a workflow catalog source by index."""
     from .workflows.catalog import WorkflowCatalog, WorkflowValidationError
 
+import utils.transport
+import utils.session
     project_root = _require_specify_project()
     catalog = WorkflowCatalog(project_root)
     try:
